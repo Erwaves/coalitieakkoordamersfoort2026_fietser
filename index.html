@@ -30,6 +30,17 @@
         opacity: 0.9;
       }
 
+      .header-link {
+        color: #96fc82;
+        font-weight: 550;
+        text-decoration: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+      }
+
+      .header-link:hover {
+        border-bottom-color: #96fc82;
+      }
+
       .container {
         max-width: 1200px;
         margin: 30px auto;
@@ -77,12 +88,25 @@
         text-align: right;
         margin-top: auto;
       }
+
+      .footer-link {
+        color: #575757;
+      }
     </style>
   </head>
   <body>
     <div class="header">
       <h1>🚲 Fietsen in Amersfoort 2026-2030</h1>
-      <p>Belangrijkste punten uit het coalitieakkoord voor fietsers</p>
+      <p>
+        Belangrijkste punten uit het
+        <a
+          class="header-link"
+          href="https://amersfoort.raadsinformatie.nl/document/17180638/2/Coalitieakkoord+2026-2030+Stad+in+verbinding?connection_type=1&connection_id=10387340"
+          target="_blank"
+          >coalitieakkoord</a
+        >
+        voor fietsers
+      </p>
     </div>
 
     <div class="container">
@@ -212,6 +236,7 @@
 
     <div class="footer">
       <a
+        class="footer-link"
         href="https://amersfoort.raadsinformatie.nl/document/17180638/2/Coalitieakkoord+2026-2030+Stad+in+verbinding?connection_type=1&connection_id=10387340"
         target="_blank"
         >Coalitieakkoord Amersfoort 2026-2030</a
